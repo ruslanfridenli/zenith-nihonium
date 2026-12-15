@@ -66,3 +66,4 @@
 - patch 23 — zenith nihonium — lua automata
 - patch 24 — zenith nihonium — lua automata
 - patch 25 — zenith nihonium — lua automata
+- patch 26 — zenith nihonium — lua automata
