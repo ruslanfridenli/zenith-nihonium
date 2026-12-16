@@ -164,3 +164,4 @@
 - patch 75 — zenith nihonium — lua automata
 - patch 76 — zenith nihonium — lua automata
 - patch 77 — zenith nihonium — lua automata
+- patch 79 — zenith nihonium — lua automata
