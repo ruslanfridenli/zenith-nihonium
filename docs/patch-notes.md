@@ -153,3 +153,4 @@
 - patch 64 — zenith nihonium — lua automata
 - patch 65 — zenith nihonium — lua automata
 - patch 66 — zenith nihonium — lua automata
+- patch 67 — zenith nihonium — lua automata
