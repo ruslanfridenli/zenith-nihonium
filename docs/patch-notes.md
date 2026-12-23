@@ -279,3 +279,4 @@
 - patch 35 — zenith nihonium — lua automata
 - patch 36 — zenith nihonium — lua automata
 - patch 42 — zenith nihonium — lua automata
+- patch 43 — zenith nihonium — lua automata
